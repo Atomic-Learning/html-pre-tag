@@ -2,10 +2,7 @@ In HTML, the `<pre>`{.html} tag is used to display preformatted text. Unlike nor
 
 For example, the following content is displayed with the same spacing and line breaks as written:
 
-<pre>
-<strong>This is a sample of preformatted text.</strong>
-    It preserves spaces and line breaks.
-</pre>
+![Some pre-formatted text with a monospaced font. The first line is in bold and the second is indented](resources/pre-example.png)
 
 This was created using the following HTML code:
 
@@ -20,8 +17,6 @@ HTML is still parsed inside `pre`{.html}. In the example above, the `<strong>`{.
 
 Note that long lines inside `pre`{.html} usually do not wrap. For example, the following content is created using a single line in the HTML source:
 
-<pre>
-This is a very long line of preformatted text that does not wrap. It just goes on and on and on and on and on and on and on and on and on and on and on and on and on and on.
-</pre>
+![A pre box containing text that does not wrap and requires horizontal scrolling](resources/pre-horizontal-scroll.png)
 
-In the Atomic Learning platform, the `pre`{.html} tag has custom styling (such as the different font and background) applied to it across the site, which provides the styling seen in the above examples.
+The `pre`{.html} tag can have custom styling applied to it across the site, which provides the styling (such as the font and background) seen in the above examples.
